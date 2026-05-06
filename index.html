@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧑‍💻Mi Blog Personal</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#presentacion">Inicio</a></li>
+            <li><a href="#biografia">Sobre Mí</a></li>
+            <li><a href="#favoritos">Favoritos</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#galeria">Galería</a></li>
+        </ul>
+    </nav>
+
+    <header id="presentacion" class="hero" data-aos="zoom-in">
+        <img src="assets/imgs/descargar (3).jpg" alt="foto" class="foto-perfil">
+        
+        <h1>¡Hola! Soy <span class="destacado">Zaid</span></h1>
+        <p class="frase-descriptiva">"La programación no se trata de lo que sabes; se trata de lo que puedes imaginar y construir con ello."</p>
+        
+        <div class="datos-personales">
+            <p><i class="fa-solid fa-cake-candles"></i> <strong>Cumple:</strong> 28 de Febrero</p>
+            <p><i class="fa-solid fa-star"></i> <strong>Signo:</strong> Pisis</p>
+            <p><i class="fa-solid fa-calendar-day"></i> <strong>Edad:</strong> 17 años</p>
+            <p><i class="fa-solid fa-location-dot"></i> <strong>Origen:</strong> Mayorazgo</p>
+        </div>
+    </header>
+
+    <section id="biografia" class="contenedor" data-aos="fade-up">
+        <h2><i class="fa-solid fa-book-open"></i> Mi Historia</h2>
+        <p>Siempre he sido de los que buscan entender a fondo las cosas, preguntando una y otra vez hasta que todo tiene sentido. Mi camino en el bachillerato ha estado lleno de momentos distintos: días en los que todo fluye, otros en los que me equivoco, y algunos donde me toca empezar desde cero.</p>
+        <p>Hoy trato de vivir de forma más sencilla, dándole importancia a la honestidad y a tratar bien a los que me rodean. No busco ser perfecto, solo quiero ser una mejor versión de mí cada día, manteniendo la curiosidad viva y el corazón listo para lo que venga. Me apasiona la idea de poder ayudar a otros con lo que sé y seguir aprendiendo de cada persona que se cruza en mi vida.</p>
+    </section>
+
+    <section id="favoritos" class="contenedor">
+        <h2 data-aos="fade-right"><i class="fa-solid fa-heart"></i> Mis Favoritos</h2>
+        
+        <div class="grid-tres-columnas">
+            <div class="tarjeta tarjeta-naranja" data-aos="flip-left" data-aos-delay="100">
+                <h3><i class="fa-solid fa-music"></i> Top Canciones</h3>
+                <ol class="lista-favoritos">
+                    <li>TRAVERSE</li>
+                    <li>BUNJABINLA</li>
+                    <li>LUMA</li>
+                    <li>ALCOLORIA</li>
+                    <li>WILLOW</li>
+                </ol>
+            </div>
+
+            <div class="tarjeta tarjeta-cian" data-aos="flip-left" data-aos-delay="200">
+                <h3><i class="fa-solid fa-tv"></i> Series</h3>
+                <ul class="lista-favoritos">
+                    <li>SAO</li>
+                    <li>JUJUTSU KAISEN</li>
+                    <li>lA NOBLESA DE LAS FRORES</li>
+                    <li>SPYXFAMYLI</li>
+                    <li>KATARO VIVE SOLO </li>
+                </ul>
+            </div>
+
+            <div class="tarjeta tarjeta-naranja" data-aos="flip-left" data-aos-delay="300">
+                <h3><i class="fa-solid fa-film"></i> Películas</h3>
+                <ul class="lista-favoritos">
+                    <li>La casa con un reloj en las paredes</li>
+                    <li>el castillo ambulante</li>
+                    <li>formula1</li>
+                    <li>minecraft</li>
+                    <li>Coraline</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="grid-dos-columnas contenedor">
+        <section class="tarjeta tarjeta-cian" data-aos="fade-right">
+            <h3><i class="fa-solid fa-heart-pulse"></i> Intereses y Gustos</h3>
+            <ul class="lista-iconos">
+                <li><i class="fa-solid fa-gamepad"></i> Videojuegos</li>
+                <li><i class="fa-solid fa-book"></i> Leer</li>
+                <li><i class="fa-solid fa-bicycle"></i> Pasear en bicicleta</li>
+                <li><i class="fa-solid fa-camera"></i> Fotografía</li>
+                <li><i class="fa-solid fa-plane"></i> Viajar</li>
+            </ul>
+        </section>
+
+        <section class="tarjeta tarjeta-naranja" data-aos="fade-left">
+            <h3><i class="fa-solid fa-handshake"></i> Valores y Personalidad</h3>
+            <p style="color: var(--color-texto); line-height: 1.8;">Me guío por la responsabilidad para cumplir mis metas, la honestidad para ser transparente, y la perseverancia para seguir adelante pese a los tropiezos. La solidaridad me recuerda la importancia de mi comunidad Mazahua, y el respeto junto con la humildad me enseñan que siempre hay algo nuevo por aprender.  </p>
+        </section>
+    </div>
+
+    <section id="habilidades" class="contenedor" data-aos="zoom-in">
+        <h2><i class="fa-solid fa-star"></i> Mis Habilidades</h2>
+        <div class="grid-habilidades">
+            <div class="habilidad-item"><i class="fa-brands fa-html5 color-html"></i><span>HTML5</span></div>
+            <div class="habilidad-item"><i class="fa-brands fa-css3-alt color-css"></i><span>CSS3</span></div>
+            <div class="habilidad-item"><i class="fa-brands fa-js color-js"></i><span>JavaScript</span></div>
+            <div class="habilidad-item"><i class="fa-solid fa-basketball color-basquet"></i><span>Basquetbol</span></div>
+            <div class="habilidad-item"><i class="fa-solid fa-futbol color-futbol"></i><span>Fútbol</span></div>
+            <div class="habilidad-item"><i class="fa-solid fa-camera color-foto"></i><span>Fotografía</span></div>
+        </div>
+    </section>
+
+    <section id="galeria" class="contenedor" data-aos="fade-up">
+        <h2><i class="fa-solid fa-camera-retro"></i> Galería de Fotos</h2>
+        <div class="slider-css">
+            <div class="slide-track-css">
+                <div class="slide-css"><img src="assets/imgs/FCB.jpg" alt="FCB"></div>
+                <div class="slide-css"><img src="assets/imgs/gato.jpg" alt="gato"></div>
+                <div class="slide-css"><img src="assets/imgs/img1.jpeg" alt="img1"></div>
+                <div class="slide-css"><img src="assets/imgs/img2.jpeg" alt="img2"></div>
+                <div class="slide-css"><img src="assets/imgs/img3.jpeg" alt="img3"></div>
+                <div class="slide-css"><img src="assets/imgs/img4.jpeg" alt="img4"></div>
+                <div class="slide-css"><img src="assets/imgs/img5.jpeg" alt="img5"></div>
+                <div class="slide-css"><img src="assets/imgs/img6.jpeg" alt="img6"></div>
+                <div class="slide-css"><img src="assets/imgs/img7.jpeg" alt="img7"></div>
+                <div class="slide-css"><img src="assets/imgs/no.jpg" alt="no"></div>
+                
+                <div class="slide-css"><img src="assets/imgs/FCB.jpg" alt="FCB"></div>
+                <div class="slide-css"><img src="assets/imgs/gato.jpg" alt="gato"></div>
+                <div class="slide-css"><img src="assets/imgs/img1.jpeg" alt="img1"></div>
+                <div class="slide-css"><img src="assets/imgs/img2.jpeg" alt="img2"></div>
+                <div class="slide-css"><img src="assets/imgs/img3.jpeg" alt="img3"></div>
+                <div class="slide-css"><img src="assets/imgs/img4.jpeg" alt="img4"></div>
+                <div class="slide-css"><img src="assets/imgs/img5.jpeg" alt="img5"></div>
+                <div class="slide-css"><img src="assets/imgs/img6.jpeg" alt="img6"></div>
+                <div class="slide-css"><img src="assets/imgs/img7.jpeg" alt="img7"></div>
+                <div class="slide-css"><img src="assets/imgs/no.jpg" alt="no"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <h3>¡Contactame!</h3> <div class="redes">
+            <a href="https://www.facebook.com/reptilianx/" class="social-fb" title="Facebook"><i class="fa-brands fa-facebook fa-2x"></i></a> 
+            <a href="https://www.instagram.com/ramonn.ftp/" class="social-ig" title="Instagram"><i class="fa-brands fa-instagram fa-2x"></i></a> 
+            <a href="mailto:ramonrrxd@gmail.com" class="social-mail" title="Correo"><i class="fa-solid fa-envelope fa-2x"></i></a>
+        </div>
+        <p class="copyright">© 2026 Blog Personal</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
